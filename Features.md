@@ -1,4 +1,6 @@
 **_"Features, the best part of anything!"_**
+> Page is a work in progress
+***
 # Understanding the UI
 ![Screenshot (396)](https://github.com/user-attachments/assets/40f5bb0f-2842-4138-8b20-10be25722885)
 Here, we have an image of the standard information. Let's go over it in order.
@@ -41,3 +43,4 @@ Time for the fun stuff! In this case, the term "burn" references an orbital mane
 > wait, it's spelled "maneuver" and not "manuever"?
 ***
 Once the user select which apsis to change, you will be warped to the opposite apsis (because physics) and time will stop until the burn is complete. The user then inputs their desired apsis height. A confirmation prompt is then shown displaying the needed dV to complete the burn. If the user confirms, the burn is completed and the ship's dV reserves are updated.
+
