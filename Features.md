@@ -16,4 +16,28 @@ This portion displays more information about the orbit. This includes altitude, 
 * Warp speed is how fast time is passing by (ex. Warp speed of 1 means 1 sec/1 sec, 100 means 100 sec/1 sec, etc.)
 * dV is an abbreviation for delta-V
 
-### The List of Inputs (The White Bit)
+## The List of Inputs (The White Bit)
+This section displays all potential inputs.
+***
+> The "save" and "load" functions do not work yet, and likely will not be implemented until version 0.3.0 or later.
+***
+### Updating the sim
+"type 'u' to update the simulation"
+Updating the simulation is one of the most important pieces of the program. Without it, the sim would be stuck at the same position forever. Not very fun to stare at.
+* Takes how much time has passed and uses that to update the simulation accordingly.
+
+### Time Warp
+"type 'warp' to change the speed of time"
+Right what it says on the can. Allows the user to change the warp speed. Useful for watching the statistic fluctuate.
+
+### Auto
+"type 'auto' to auto-update"
+Again, conveniently self-explanatory. Updates the simulation by itself approx. 5x per second.
+
+### Burn
+"type 'burn' to make a burn at apoapsis or periapsis"
+Time for the fun stuff! In this case, the term "burn" references an orbital maneuver.
+***
+> wait, it's spelled "maneuver" and not "manuever"?
+***
+Once the user select which apsis to change, you will be warped to the opposite apsis (because physics) and time will stop until the burn is complete. The user then inputs their desired apsis height. A confirmation prompt is then shown displaying the needed dV to complete the burn. If the user confirms, the burn is completed and the ship's dV reserves are updated.
