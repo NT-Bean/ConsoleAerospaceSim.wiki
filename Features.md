@@ -32,11 +32,11 @@ Updating the simulation is one of the most important pieces of the program. With
 "type 'warp' to change the speed of time"
 Right what it says on the can. Allows the user to change the warp speed. Useful for watching the statistic fluctuate.
 
-### Auto
+### Auto-Update
 "type 'auto' to auto-update"
 Again, conveniently self-explanatory. Updates the simulation by itself approx. 5x per second.
 
-### Burn
+### Adjusting Your Orbit
 "type 'burn' to make a burn at apoapsis or periapsis"
 Time for the fun stuff! In this case, the term "burn" references an orbital maneuver.
 ***
