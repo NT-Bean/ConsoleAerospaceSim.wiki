@@ -1,4 +1,4 @@
-### _"Features, the best part of anything!"_
+**_"Features, the best part of anything!"_**
 # Understanding the UI
 ![Screenshot (396)](https://github.com/user-attachments/assets/40f5bb0f-2842-4138-8b20-10be25722885)
 Here, we have an image of the standard information. Let's go over it in order.
